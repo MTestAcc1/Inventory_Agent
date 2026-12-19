@@ -1,0 +1,10 @@
+{
+  "OPENAI_API_KEY": "REPLACE_WITH_YOUR_ENDPOINT_KEY",
+  "OPENAI_API_BASE": "http://your-private-model-host:8000/v1",
+  "PRIMARY_MODEL": "your-primary-deployment-name",
+  "EVALUATOR_MODEL": "your-evaluator-deployment-name",
+  "DB_PATH": "/absolute/server/path/supply_chain_ops.db",
+  "EVALUATION_CSV": "/absolute/server/path/test_queries.csv",
+  "AUDIT_LOG_PATH": "/absolute/writable/path/query_audit.jsonl",
+  "ALLOW_LLM_DATA_PROCESSING": false
+}
